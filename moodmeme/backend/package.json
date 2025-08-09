@@ -1,0 +1,21 @@
+{
+  "name": "moodmeme-backend",
+  "version": "1.0.0",
+  "description": "MoodMeme AI-powered meme generator backend",
+  "main": "real-server.js",
+  "scripts": {
+    "start": "node real-server.js",
+    "dev": "node real-server.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "openai": "^5.12.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "simple-test.html": {
+      "memory": 1024
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/simple-test.html"
+    }
+  ]
+}
